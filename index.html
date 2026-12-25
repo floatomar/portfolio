@@ -25,7 +25,7 @@
 
   <!-- Visitors go straight to the real site. Crawlers don't run scripts,
        so they stay here and read the tags above. -->
-  <script>location.replace('https://portfolio.omar-abdalmajeed.workers.dev/');</script>
+  <script>location.replace('https://portfolio.omar-abdalmajeed.workers.dev/?r=' + (document.referrer.split('/')[2] || '') + location.search.replace('?', '&'));</script>
   <style>
     html { background: #0b0b0a; color: #f2ede4; font: 15px/1.5 Inter, system-ui, -apple-system, sans-serif; }
     body { min-height: 100vh; margin: 0; display: grid; place-items: center; }
